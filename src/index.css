@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-khet font-sans text-ink antialiased; font-size: 16px; }
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+.tnum { font-variant-numeric: tabular-nums; }
+::selection { background: #E2A615; color: #1E2A1B; }
+/* the dashed "stitch" line used under the hero and in the sidebar */
+.stitch { background-image: repeating-linear-gradient(90deg, #E2A615 0 10px, transparent 10px 18px); height: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
