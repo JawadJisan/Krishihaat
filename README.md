@@ -1,5 +1,7 @@
 # KrishiHaat — Farm-to-Home Harvest Pre-Order (demo)
 
+**Live site:** https://krishihaat.vercel.app
+
 Reference demo for **Programming Hero B14, Assignment 10 (KrishiHaat)**. It is the same site as the live artifact:
 buyers pre-order harvest batches in kg, verified farmer groups (operators) post batches, and the admin manages crops,
 users and analytics.
@@ -20,9 +22,8 @@ Node 18 or newer.
 
 ## Deploy on Vercel
 
-1. Push this folder to a GitHub repo.
-2. On vercel.com: **Add New → Project →** import the repo.
-3. Framework preset **Vite** (build command `npm run build`, output folder `dist`). Click **Deploy**.
+This repo is connected to the Vercel project `krishihaat`. Every push to `main` deploys to production automatically
+(framework preset Vite, build command `npm run build`, output folder `dist`).
 
 No rewrite rules are needed: the site uses hash routes (`#batches`, `#dashboard-user` …).
 
